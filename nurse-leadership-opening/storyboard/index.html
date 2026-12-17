@@ -1,0 +1,1891 @@
+<!doctype html>
+<!-- Shared screens for the whole course (v2, 2026-11-26), built on the approved frame Option 6 "Soft Teal Clinical Frame".
+     Updated with 10 unique custom SVG nursing/hospital illustrations (no repeated artwork) + 5 essential missing screens/layers
+     (Left Menu Drawer, Resources PDF Layer, Bookmark Resume Layer, Interactive Case Study, and Guided Wellness Breathing Break). -->
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shared Screens · Leadership-Wellness Coaching Program</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #142D4E;
+  --navy9: #0B1B30;
+  --gold: #C9A34E;
+  --gold-soft: #F7F1E1;
+  --gold-border: #E5D4AA;
+  --teal: #408C91;
+  --tint: #E8F1F1;
+  --tint-mid: #CBE0E1;
+  --ink: #14202E;
+  --paper: #F5F7F8;
+  --mist: #D6DCE5;
+  --sub: #364659;
+  --ok: #2F6F4F;
+  --ok-soft: #E6F2EC;
+  --bad: #9B2C2C;
+  --bad-soft: #F9E8E8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Open Sans", Arial, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+/* ---------- Page Header ---------- */
+header.page {
+  background: #fff;
+  border-bottom: 1px solid var(--mist);
+  padding: 28px 40px 22px;
+  position: relative;
+}
+
+header.page::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6px;
+  background: var(--teal);
+}
+
+header.page h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+header.page p {
+  font-size: 15px;
+  max-width: 1080px;
+  margin-top: 6px;
+  color: var(--sub);
+}
+
+/* ---------- Sticky Filter Bar ---------- */
+.filter-bar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--mist);
+  box-shadow: 0 4px 14px rgba(20, 45, 78, 0.05);
+}
+
+.filter-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.f-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.f-btn {
+  appearance: none;
+  border: 1px solid var(--mist);
+  background: var(--paper);
+  color: var(--navy);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.f-btn:hover {
+  background: var(--tint);
+  border-color: var(--tint-mid);
+}
+
+.f-btn.active {
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+}
+
+.hint-badge {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--navy);
+  background: var(--gold-soft);
+  border: 1px solid var(--gold-border);
+  padding: 5px 13px;
+  border-radius: 999px;
+}
+
+/* ---------- Main Layout ---------- */
+.wrap {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 24px 24px 64px;
+}
+
+.legend {
+  background: #fff;
+  border: 1px solid var(--mist);
+  border-radius: 14px;
+  padding: 18px 22px;
+  font-size: 14px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(20, 45, 78, 0.03);
+}
+
+.legend b {
+  color: var(--navy);
+}
+
+.legend ol {
+  margin: 8px 0 0 20px;
+  columns: 2;
+  column-gap: 32px;
+}
+
+.added-banner {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: var(--tint);
+  border: 1px solid var(--tint-mid);
+  border-radius: 10px;
+  font-size: 13.5px;
+  color: var(--navy);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 1000px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .legend ol {
+    columns: 1;
+  }
+  .wrap {
+    padding: 16px;
+  }
+  header.page {
+    padding: 24px 16px;
+  }
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--mist);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(20, 45, 78, 0.04);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.card:hover {
+  box-shadow: 0 10px 26px rgba(20, 45, 78, 0.09);
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.card-top h2 {
+  font-size: 17px;
+  color: var(--navy);
+  font-weight: 800;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.card-top h2 .id {
+  font-size: 12px;
+  background: var(--tint);
+  border: 1px solid var(--tint-mid);
+  border-radius: 99px;
+  padding: 2px 10px;
+  font-weight: 800;
+}
+
+.card-top h2 .new-tag {
+  font-size: 11px;
+  background: var(--gold-soft);
+  border: 1px solid var(--gold-border);
+  color: var(--navy);
+  border-radius: 99px;
+  padding: 2px 9px;
+  font-weight: 800;
+}
+
+.zoom-btn {
+  appearance: none;
+  border: 1px solid var(--tint-mid);
+  background: var(--tint);
+  color: var(--navy);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 11px;
+  border-radius: 99px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.zoom-btn:hover {
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+}
+
+.card .meta {
+  font-size: 12.5px;
+  color: var(--sub);
+  margin: 5px 0 10px;
+}
+
+.card .meta b {
+  color: var(--navy);
+}
+
+.vp {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid var(--mist);
+  background: #fff;
+  cursor: zoom-in;
+}
+
+.stage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1280px;
+  height: 720px;
+  transform-origin: top left;
+}
+
+/* ---------- Lightbox Modal for Large Inspection ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(11, 27, 48, 0.78);
+  backdrop-filter: blur(5px);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lb-bar {
+  width: min(1240px, 95vw);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.lb-title {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.lb-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.lb-btn {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 15px;
+  border-radius: 99px;
+  cursor: pointer;
+}
+
+.lb-btn:hover {
+  background: #fff;
+  color: var(--navy);
+}
+
+.lb-vp {
+  width: min(1240px, 95vw);
+  aspect-ratio: 16 / 9;
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- Stage Components (Approved Option 6 Soft Teal Clinical Frame) ---------- */
+.s {
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  color: var(--ink);
+  overflow: hidden;
+}
+
+.ic {
+  display: inline-block;
+  vertical-align: middle;
+  flex: none;
+}
+
+.ib {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: var(--paper);
+  border: 1px solid var(--mist);
+  flex: none;
+}
+
+.title {
+  font-weight: 800;
+  font-size: 19px;
+}
+
+.counter {
+  font-weight: 700;
+  font-size: 14.5px;
+  white-space: nowrap;
+  background: #fff;
+  border: 1px solid var(--tint-mid);
+  padding: 6px 15px;
+  border-radius: 99px;
+  color: var(--navy);
+}
+
+.pill {
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 15.5px;
+  padding: 0 22px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.pill.big {
+  height: 52px;
+  padding: 0 32px;
+  font-size: 16.5px;
+}
+
+.navy {
+  background: var(--navy);
+  color: #fff;
+}
+
+.outline {
+  border: 2px solid var(--navy);
+  color: var(--navy);
+  background: #fff;
+}
+
+.locked {
+  opacity: 0.48;
+}
+
+.seek {
+  position: relative;
+  flex: 1;
+  height: 7px;
+  border-radius: 99px;
+  background: var(--mist);
+}
+
+.seek i {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 38%;
+  border-radius: 99px;
+  background: var(--teal);
+}
+
+.seek b {
+  position: absolute;
+  top: 50%;
+  left: 38%;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 3px solid #fff;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 1px 5px rgba(20, 45, 78, 0.35);
+}
+
+.k {
+  font-size: 15px;
+  color: var(--navy);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.k::before {
+  content: "";
+  width: 24px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--teal);
+}
+
+.h {
+  font-size: 34px;
+  color: var(--navy);
+  line-height: 1.24;
+  font-weight: 800;
+}
+
+.p {
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 99px;
+  padding: 5px 14px;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.chip.t {
+  background: var(--tint);
+  border: 1px solid var(--tint-mid);
+}
+
+.chip.g {
+  background: var(--gold-soft);
+  border: 1px solid var(--gold-border);
+}
+
+.box {
+  background: var(--paper);
+  border: 1px solid var(--mist);
+  border-radius: 14px;
+}
+
+.sme {
+  color: var(--bad);
+  font-weight: 700;
+}
+
+.dim {
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 27, 48, 0.38);
+  backdrop-filter: blur(2px);
+}
+
+.picframe {
+  border-radius: 32px 32px 32px 96px;
+  overflow: hidden;
+  border: 5px solid #fff;
+  box-shadow: 0 18px 40px rgba(20, 45, 78, 0.12);
+  background: var(--tint);
+}
+
+/* Tinted Left Menu Drawer (Option 6) */
+.drawer-left {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 400px;
+  background: var(--tint);
+  color: var(--navy);
+  border-right: 3px solid var(--teal);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 16px 0 38px rgba(11, 27, 48, 0.18);
+}
+
+.drawer-left .bar {
+  height: 7px;
+  background: #fff;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.drawer-left .bar i {
+  display: block;
+  height: 100%;
+  width: 30%;
+  background: var(--teal);
+  border-radius: 99px;
+}
+
+.drawer-left ol {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.drawer-left li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15.5px;
+  padding: 8px 11px;
+  border-radius: 9px;
+}
+
+.drawer-left li .d {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 2px solid var(--navy);
+  flex: none;
+}
+
+.drawer-left li.done .d {
+  background: var(--teal);
+  border-color: var(--teal);
+}
+
+.drawer-left li.now {
+  background: #fff;
+  border-left: 4px solid var(--gold);
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(20, 45, 78, 0.06);
+}
+
+.drawer-left li.now .d {
+  background: var(--gold);
+  border-color: var(--navy);
+}
+
+.drawer-left li.lock {
+  opacity: 0.68;
+}
+</style>
+</head>
+<body>
+
+<header class="page">
+  <h1>Shared Screens · E-Module Leadership-Wellness Coaching Program</h1>
+  <p>Complete 25-screen reusable template kit on the approved <b>Option 6 · Soft Teal Clinical Frame</b>. Every screen now carries its own dedicated custom hospital/nursing illustration, plus the essential player overlays and interactive templates.</p>
+</header>
+
+<div class="filter-bar">
+  <div class="filter-inner">
+    <div class="f-group" role="tablist" aria-label="Filter screens">
+      <button type="button" class="f-btn active" data-cat="all">All Screens (25)</button>
+      <button type="button" class="f-btn" data-cat="global">Course Start &amp; Global Overlays (8)</button>
+      <button type="button" class="f-btn" data-cat="module">Module Flow &amp; Activities (10)</button>
+      <button type="button" class="f-btn" data-cat="eval">Quizzes, Certificate &amp; End (7)</button>
+    </div>
+    <span class="hint-badge">Click any screen to enlarge 16:9 ↗</span>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="legend">
+    <b>Course flow these screens serve</b> (client's 12 parts + common rules F1–F6):
+    <ol>
+      <li>Cover → Welcome → Pre-training questionnaire (Google Form) → Course home map</li>
+      <li>Global player layers: Left Menu drawer, Help ("?"), PDF Resources drawer, and Bookmark Resume prompt</li>
+      <li>Per module: Opener → Objectives → Sections (Opener + Content + Case Study + Wellness Breathing + Practice &amp; Feedback + Reflection) → Summary → Quiz → End</li>
+      <li>After Module 7: Final assessment (Intro → Questions → Result) → Post-training questionnaire → Certificate → Course end</li>
+    </ol>
+    <div class="added-banner">
+      <b>What was updated &amp; added:</b>
+      10 distinct custom SVG hospital illustrations (replacing the repeated image across Cover, Welcome, Opener, Section, Content, Case Study, Quiz, Module End, Final Evaluation &amp; Course End) · Fixed Course Map card alignment · Added <b>5 key screens/layers</b> marked with <span style="background:var(--gold-soft);border:1px solid var(--gold-border);padding:1px 7px;border-radius:99px;font-weight:800;font-size:12px">NEW</span>: Left Menu Drawer, PDF Resources Modal, Bookmark Resume Prompt, Interactive Ward Case Study, and Guided Wellness Breathing Break.
+    </div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+</div>
+
+<!-- Lightbox Modal -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screen preview">
+  <div class="lb-bar">
+    <div class="lb-title" id="lbTitle">Screen Preview</div>
+    <div class="lb-actions">
+      <button type="button" class="lb-btn" id="lbPrev">← Previous</button>
+      <button type="button" class="lb-btn" id="lbNext">Next →</button>
+      <button type="button" class="lb-btn" id="lbClose">✕ Close</button>
+    </div>
+  </div>
+  <div class="lb-vp" id="lbVp">
+    <div class="stage" id="lbStage"></div>
+  </div>
+</div>
+
+<script>
+const P = {
+  pkg: "Leadership-Wellness Coaching Program",
+  unit: "Module 1 · Transformational Leadership",
+  n: 7,
+  N: 24
+};
+
+const MODS = [
+  "Transformational Leadership",
+  "Emotional Intelligence",
+  "Stress Management & Resilience",
+  "Coaching & Supportive Leadership",
+  "Time, Prioritization & Decisions",
+  "Communication & Psych Safety",
+  "Integration: Leadership & Wellness"
+];
+
+const SECS = [
+  ["Welcome", "done"],
+  ["Objectives", "done"],
+  ["1.1 Introduction", "done"],
+  ["1.2 The Four Dimensions", "now"],
+  ["1.3 In Nursing Practice", "lock"],
+  ["1.4 Case Study", "lock"],
+  ["Summary", "lock"],
+  ["Knowledge Check", "lock"]
+];
+
+const I = {
+  menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+  home: '<path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/>',
+  help: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 015 .3c0 1.7-2.5 2-2.5 3.7M12 17h.01"/>',
+  next: '<path d="M9 6l6 6-6 6"/>',
+  prev: '<path d="M15 6l-6 6 6 6"/>',
+  pause: '<path d="M8 5h3v14H8zM13 5h3v14h-3z" fill="currentColor" stroke="none"/>',
+  replay: '<path d="M4 12a8 8 0 102.3-5.6M4 4v5h5"/>',
+  sound: '<path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9a4 4 0 010 6M18.5 6.5a8 8 0 010 11"/>',
+  cc: '<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M10 10.5a2 2 0 100 3M16 10.5a2 2 0 100 3"/>',
+  close: '<path d="M6 6l12 12M18 6L6 18"/>',
+  lock: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/>',
+  doc: '<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/>',
+  check: '<path d="M5 12l5 5 9-10"/>',
+  x: '<path d="M7 7l10 10M17 7L7 17"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  ext: '<path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/>',
+  award: '<circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/>',
+  edit: '<path d="M4 20h4L19 9l-4-4L4 16z"/>',
+  target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/>',
+  download: '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
+  flag: '<path d="M5 21V4h11l-2 4 2 4H5"/>',
+  retry: '<path d="M4 12a8 8 0 102.3-5.6M4 4v5h5"/>',
+  key: '<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/>',
+  bookmark: '<path d="M6 4h12v17l-6-4-6 4z"/>',
+  heart: '<path d="M12 20s-7-4.6-9-8.6A5.2 5.2 0 0112 6a5.2 5.2 0 019 5.4c-2 4-9 8.6-9 8.6z"/>'
+};
+
+const ic = (n, c, s = 21) =>
+  `<svg class="ic" style="color:${c || 'currentColor'};width:${s}px;height:${s}px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
+
+/* ============================================================================
+   10 DISTINCT CUSTOM NURSING & HOSPITAL ILLUSTRATIONS (Zero Duplicate Visuals)
+   ============================================================================ */
+
+/* 1. Cover Art: Modern Medical Center Atrium & Nurse Leadership Trio */
+const artCover = () => `
+<svg viewBox="0 0 640 560" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Modern hospital exterior and confident nursing leadership team">
+  <rect width="640" height="560" fill="#EBF4F4"/>
+  <circle cx="510" cy="110" r="145" fill="#F7F1E1"/>
+  <circle cx="510" cy="110" r="95" fill="#FBF7EE"/>
+  <!-- Modern Hospital Glass Building Facade -->
+  <rect x="56" y="72" width="420" height="360" rx="20" fill="#FFFFFF" stroke="#C5DCDF" stroke-width="3"/>
+  <rect x="84" y="106" width="364" height="58" rx="10" fill="#E8F1F1"/>
+  <rect x="84" y="182" width="364" height="58" rx="10" fill="#E8F1F1"/>
+  <rect x="84" y="258" width="364" height="58" rx="10" fill="#E8F1F1"/>
+  <line x1="204" y1="106" x2="204" y2="316" stroke="#FFFFFF" stroke-width="5"/>
+  <line x1="326" y1="106" x2="326" y2="316" stroke="#FFFFFF" stroke-width="5"/>
+  <!-- Hospital Emblem Sign -->
+  <rect x="226" y="44" width="80" height="54" rx="14" fill="#142D4E"/>
+  <path d="M266 57 v28 M252 71 h28" stroke="#C9A34E" stroke-width="5" stroke-linecap="round"/>
+  <!--ECG Horizon Ribbon-->
+  <path d="M0 390 H140 L158 356 L178 418 L202 318 L222 422 L238 390 H640" fill="none" stroke="#408C91" stroke-width="4" opacity="0.4"/>
+  <!-- Left Nurse (Hijab, Teal Coat) -->
+  <g transform="translate(115, 228)">
+    <path d="M24 128 C24 100 50 92 76 92 C102 92 128 100 128 128 L138 332 L14 332 Z" fill="#408C91"/>
+    <polygon points="62,92 76,124 90,92" fill="#FFFFFF"/>
+    <path d="M44 54 C44 22 108 22 108 54 C110 86 102 104 76 108 C50 104 42 86 44 54 Z" fill="#142D4E"/>
+    <ellipse cx="76" cy="58" rx="21" ry="24" fill="#E6B493"/>
+    <path d="M67 55 Q70 52 73 55 M81 55 Q84 52 87 55" fill="none" stroke="#14202E" stroke-width="2" stroke-linecap="round"/>
+    <path d="M71 69 Q77 74 83 69" fill="none" stroke="#8C4E3C" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <!-- Right Nurse (Male, Scrubs + Stethoscope) -->
+  <g transform="translate(388, 218)">
+    <rect x="66" y="76" width="22" height="24" rx="8" fill="#D59C78"/>
+    <path d="M20 132 C20 102 48 92 78 92 C108 92 136 102 136 132 L146 342 L10 342 Z" fill="#2F757A"/>
+    <path d="M56 96 C52 132 62 150 74 154 M98 96 C102 128 96 144 88 150" fill="none" stroke="#142D4E" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="75" cy="156" r="6" fill="#C9A34E"/>
+    <ellipse cx="78" cy="54" rx="23" ry="27" fill="#D59C78"/>
+    <path d="M55 48 C54 24 72 16 92 20 C104 23 106 38 102 48 C94 36 82 34 68 36 C60 37 57 42 55 48 Z" fill="#14202E"/>
+    <path d="M68 53 Q71 50 74 53 M84 53 Q87 50 90 53" fill="none" stroke="#14202E" stroke-width="2" stroke-linecap="round"/>
+    <path d="M72 67 Q78 72 85 67" fill="none" stroke="#7A4430" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <!-- Center Nurse Leader (Navy Blazer + Gold Leadership Badge + Folder) -->
+  <g transform="translate(238, 178)">
+    <circle cx="88" cy="22" r="16" fill="#14202E"/>
+    <rect x="76" y="84" width="24" height="26" rx="8" fill="#E2AD8C"/>
+    <path d="M14 146 C14 110 46 98 88 98 C130 98 162 110 162 146 L174 382 L2 382 Z" fill="#142D4E"/>
+    <polygon points="66,98 88,172 110,98" fill="#FFFFFF"/>
+    <rect x="108" y="134" width="22" height="10" rx="3" fill="#C9A34E"/>
+    <ellipse cx="88" cy="58" rx="26" ry="30" fill="#E2AD8C"/>
+    <path d="M62 56 C60 28 82 20 104 26 C116 30 118 46 114 56 C106 42 94 38 78 40 C68 42 64 48 62 56 Z" fill="#14202E"/>
+    <path d="M76 56 Q80 53 84 56 M94 56 Q98 53 102 56" fill="none" stroke="#14202E" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M81 71 Q89 77 97 71" fill="none" stroke="#9B5642" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="52" y="196" width="72" height="92" rx="10" fill="#F7F1E1" stroke="#C9A34E" stroke-width="3"/>
+    <path d="M74 228 h28 M74 242 h20" stroke="#142D4E" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+</svg>`;
+
+/* 2. Welcome Art: Collaborative Morning Vision Huddle & Whiteboard */
+const artWelcome = () => `
+<svg viewBox="0 0 600 420" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nurse manager welcoming staff around a vision huddle board">
+  <rect width="600" height="420" fill="#F2F8F8"/>
+  <!-- Strategy & Wellness Board -->
+  <rect x="54" y="34" width="492" height="214" rx="18" fill="#FFFFFF" stroke="#BDD6D8" stroke-width="3"/>
+  <rect x="78" y="56" width="140" height="12" rx="6" fill="#142D4E"/>
+  <!-- 4 Pillar Sticky Cards -->
+  <rect x="78" y="86" width="102" height="74" rx="10" fill="#E8F1F1" stroke="#408C91" stroke-width="2"/>
+  <circle cx="98" cy="108" r="8" fill="#408C91"/>
+  <rect x="90" y="128" width="72" height="7" rx="3.5" fill="#142D4E"/>
+
+  <rect x="194" y="86" width="102" height="74" rx="10" fill="#F7F1E1" stroke="#C9A34E" stroke-width="2"/>
+  <circle cx="214" cy="108" r="8" fill="#C9A34E"/>
+  <rect x="206" y="128" width="72" height="7" rx="3.5" fill="#142D4E"/>
+
+  <rect x="310" y="86" width="102" height="74" rx="10" fill="#EBF0F5" stroke="#142D4E" stroke-width="2"/>
+  <circle cx="330" cy="108" r="8" fill="#142D4E"/>
+  <rect x="322" y="128" width="72" height="7" rx="3.5" fill="#142D4E"/>
+
+  <rect x="426" y="86" width="96" height="74" rx="10" fill="#E8F1F1" stroke="#408C91" stroke-width="2"/>
+  <path d="M442 110 L452 100 L460 116 L470 96 L478 110" fill="none" stroke="#408C91" stroke-width="3" stroke-linecap="round"/>
+  <rect x="438" y="128" width="68" height="7" rx="3.5" fill="#142D4E"/>
+
+  <!-- Connecting Journey Line on Board -->
+  <path d="M128 190 Q290 218 474 186" fill="none" stroke="#C9A34E" stroke-width="3.5" stroke-dasharray="7 6" stroke-linecap="round"/>
+
+  <!-- Nurse Leader Presenting at Left -->
+  <g transform="translate(96, 178)">
+    <ellipse cx="64" cy="44" rx="23" ry="26" fill="#E2AD8C"/>
+    <path d="M41 42 C40 16 64 10 82 18 C92 22 92 36 87 44 C80 32 66 30 52 32 Z" fill="#14202E"/>
+    <path d="M14 114 C14 86 38 78 64 78 C90 78 114 86 114 114 L124 242 L4 242 Z" fill="#142D4E"/>
+    <polygon points="50,78 64,126 78,78" fill="#FFFFFF"/>
+    <path d="M106 104 L164 62" stroke="#142D4E" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="168" cy="58" r="9" fill="#E2AD8C"/>
+  </g>
+  <!-- Two Engaged Nurses Listening on Right -->
+  <g transform="translate(310, 198)">
+    <path d="M32 42 C32 14 88 14 88 42 C90 68 82 84 60 88 C38 84 30 68 32 42 Z" fill="#408C91"/>
+    <ellipse cx="60" cy="46" rx="19" ry="21" fill="#E6B493"/>
+    <path d="M16 106 C16 82 36 76 60 76 C84 76 104 82 104 106 L112 222 L8 222 Z" fill="#FFFFFF" stroke="#CBD8E1" stroke-width="2"/>
+  </g>
+  <g transform="translate(426, 192)">
+    <ellipse cx="58" cy="44" rx="21" ry="24" fill="#D59C78"/>
+    <path d="M37 40 C36 18 56 12 74 16 C82 20 82 34 78 40 Z" fill="#14202E"/>
+    <path d="M14 108 C14 84 34 76 58 76 C82 76 102 84 102 108 L110 228 L6 228 Z" fill="#408C91"/>
+  </g>
+</svg>`;
+
+/* 3. Module Opener Art: Nurses' Station Team Coaching (Signature Scene) */
+const artStationCoaching = () => `
+<svg viewBox="0 0 640 560" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nurse leader coaching her team at the ward station">
+  <rect width="640" height="560" fill="#E8F2F2"/>
+  <circle cx="530" cy="90" r="165" fill="#F7F1E1" opacity="0.75"/>
+  <rect x="42" y="54" width="330" height="230" rx="16" fill="#F9FCFC" stroke="#BDD6D8" stroke-width="2"/>
+  <line x1="152" y1="54" x2="152" y2="284" stroke="#BDD6D8" stroke-width="2"/>
+  <line x1="262" y1="54" x2="262" y2="284" stroke="#BDD6D8" stroke-width="2"/>
+  <rect x="404" y="68" width="192" height="126" rx="14" fill="#142D4E"/>
+  <rect x="418" y="84" width="66" height="8" rx="4" fill="#C9A34E"/>
+  <path d="M418 148 H456 L464 134 L473 162 L483 116 L493 164 L501 148 H536 L543 138 L550 154 L557 148 H582" fill="none" stroke="#408C91" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="557" cy="148" r="5" fill="#C9A34E"/>
+  <g transform="translate(118, 174)">
+    <path d="M28 134 C28 106 52 96 82 96 C112 96 136 106 136 134 L144 260 L20 260 Z" fill="#408C91"/>
+    <polygon points="66,96 82,126 98,96" fill="#FFFFFF"/>
+    <path d="M48 56 C48 24 116 24 116 56 C118 88 110 108 82 112 C54 108 46 88 48 56 Z" fill="#F7F9FA" stroke="#D0DCE0" stroke-width="1.5"/>
+    <ellipse cx="82" cy="60" rx="22" ry="25" fill="#E6B493"/>
+    <path d="M77 70 Q83 75 89 70" fill="none" stroke="#9E5B47" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(412, 162)">
+    <rect x="68" y="78" width="24" height="24" rx="8" fill="#D59C78"/>
+    <path d="M22 138 C22 106 48 96 80 96 C112 96 138 106 138 138 L146 272 L14 272 Z" fill="#35787C"/>
+    <ellipse cx="80" cy="54" rx="24" ry="28" fill="#D59C78"/>
+    <path d="M56 50 C54 24 72 16 92 20 C106 23 108 38 104 50 C98 38 88 34 72 36 Z" fill="#14202E"/>
+    <path d="M73 67 Q79 72 86 67" fill="none" stroke="#7A4430" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(248, 138)">
+    <circle cx="88" cy="24" r="16" fill="#14202E"/>
+    <rect x="76" y="84" width="24" height="26" rx="8" fill="#E2AD8C"/>
+    <path d="M18 146 C18 112 48 100 88 100 C128 100 158 112 158 146 L168 300 L8 300 Z" fill="#142D4E"/>
+    <polygon points="66,100 88,168 110,100" fill="#FFFFFF"/>
+    <circle cx="114" cy="138" r="5" fill="#C9A34E"/>
+    <ellipse cx="88" cy="58" rx="26" ry="30" fill="#E2AD8C"/>
+    <path d="M62 56 C60 28 82 20 104 26 C116 30 118 46 114 56 C106 42 94 38 78 40 Z" fill="#14202E"/>
+    <path d="M81 71 Q89 77 97 71" fill="none" stroke="#9B5642" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="46" y="186" width="48" height="60" rx="6" transform="rotate(-8 46 186)" fill="#FFFFFF" stroke="#CBD8E1" stroke-width="2"/>
+  </g>
+  <g transform="translate(0, 418)">
+    <rect x="28" y="0" width="584" height="16" rx="8" fill="#C9A34E"/>
+    <rect x="40" y="16" width="560" height="126" fill="#FFFFFF"/>
+    <path d="M40 105 C180 78 320 132 480 98 C535 86 575 92 600 100 V142 H40 Z" fill="#E8F1F1"/>
+  </g>
+</svg>`;
+
+/* 4. Section Opener Art: Corridor Walking Rounds & Tablet Handover */
+const artSectionRounds = () => `
+<svg viewBox="0 0 640 520" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two nurses reviewing patient care on a tablet in hospital corridor">
+  <rect width="640" height="520" fill="#F4F8F9"/>
+  <!-- Hospital Corridor Doors & Wayfinding Strip -->
+  <rect x="0" y="76" width="640" height="14" fill="#E8F1F1"/>
+  <rect x="0" y="90" width="640" height="4" fill="#408C91"/>
+  <!-- Room Door 1 -->
+  <rect x="64" y="128" width="150" height="290" rx="10" fill="#FFFFFF" stroke="#C9D8E0" stroke-width="2.5"/>
+  <rect x="94" y="158" width="90" height="100" rx="8" fill="#E8F1F1"/>
+  <rect x="230" y="142" width="48" height="28" rx="6" fill="#142D4E"/>
+  <text x="254" y="161" text-anchor="middle" font-size="13" font-weight="800" fill="#C9A34E">204</text>
+  <!-- Room Door 2 -->
+  <rect x="438" y="128" width="150" height="290" rx="10" fill="#FFFFFF" stroke="#C9D8E0" stroke-width="2.5"/>
+  <rect x="468" y="158" width="90" height="100" rx="8" fill="#E8F1F1"/>
+  <!-- Nurse Leader on Left Holding Digital Tablet -->
+  <g transform="translate(154, 148)">
+    <ellipse cx="74" cy="54" rx="25" ry="28" fill="#E2AD8C"/>
+    <path d="M49 50 C48 22 72 16 92 22 C104 26 104 42 100 50 C92 38 78 34 62 38 Z" fill="#14202E"/>
+    <path d="M18 134 C18 102 44 92 74 92 C104 92 130 102 130 134 L140 372 L8 372 Z" fill="#142D4E"/>
+    <polygon points="56,92 74,150 92,92" fill="#FFFFFF"/>
+    <path d="M112 132 C132 168 128 198 94 204" fill="none" stroke="#142D4E" stroke-width="24" stroke-linecap="round"/>
+  </g>
+  <!-- Staff Nurse on Right Discussing Chart -->
+  <g transform="translate(318, 158)">
+    <path d="M40 52 C40 20 104 20 104 52 C106 82 98 100 72 104 C46 100 38 82 40 52 Z" fill="#408C91"/>
+    <ellipse cx="72" cy="56" rx="21" ry="24" fill="#E6B493"/>
+    <path d="M18 128 C18 100 42 92 72 92 C102 92 126 100 126 128 L136 362 L8 362 Z" fill="#FFFFFF" stroke="#BDD6D8" stroke-width="2.5"/>
+    <path d="M28 126 C10 164 16 194 52 198" fill="none" stroke="#E8F1F1" stroke-width="22" stroke-linecap="round"/>
+  </g>
+  <!-- Shared Clinical Tablet in Center -->
+  <rect x="254" y="312" width="106" height="74" rx="10" transform="rotate(-6 254 312)" fill="#142D4E" stroke="#C9A34E" stroke-width="3"/>
+  <rect x="266" y="324" width="82" height="50" rx="5" transform="rotate(-6 266 324)" fill="#FFFFFF"/>
+  <path d="M276 346 L296 344 M278 358 L322 354" stroke="#408C91" stroke-width="4" stroke-linecap="round"/>
+</svg>`;
+
+/* 5. Content Screen Art: 4 Dimensions Mentorship & Visual Badges */
+const artFourDimensions = () => `
+<svg viewBox="0 0 580 340" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four dimensions of transformational leadership visual diagram with mentor nurse">
+  <rect width="580" height="340" fill="#EFF6F6"/>
+  <circle cx="290" cy="175" r="128" fill="#FFFFFF" stroke="#CBE0E1" stroke-width="2"/>
+  <circle cx="290" cy="175" r="92" fill="#F7FAFA" stroke="#C9A34E" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- 4 Orbiting Dimension Cards -->
+  <g transform="translate(36, 36)">
+    <rect width="152" height="58" rx="12" fill="#FFFFFF" stroke="#408C91" stroke-width="2"/>
+    <circle cx="28" cy="29" r="14" fill="#E8F1F1"/>
+    <path d="M23 29 l4 4 l8 -8" fill="none" stroke="#408C91" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="50" y="26" font-size="12" font-weight="800" fill="#142D4E">Role Model</text>
+    <text x="50" y="42" font-size="11" font-weight="600" fill="#364659">Integrity &amp; Trust</text>
+  </g>
+  <g transform="translate(392, 36)">
+    <rect width="152" height="58" rx="12" fill="#FFFFFF" stroke="#C9A34E" stroke-width="2"/>
+    <circle cx="28" cy="29" r="14" fill="#F7F1E1"/>
+    <circle cx="28" cy="29" r="6" fill="#C9A34E"/>
+    <text x="50" y="26" font-size="12" font-weight="800" fill="#142D4E">Shared Vision</text>
+    <text x="50" y="42" font-size="11" font-weight="600" fill="#364659">Team Purpose</text>
+  </g>
+  <g transform="translate(36, 244)">
+    <rect width="152" height="58" rx="12" fill="#FFFFFF" stroke="#142D4E" stroke-width="2"/>
+    <circle cx="28" cy="29" r="14" fill="#EBF0F5"/>
+    <path d="M28 21 v16 M20 29 h16" stroke="#142D4E" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="50" y="26" font-size="12" font-weight="800" fill="#142D4E">Innovation</text>
+    <text x="50" y="42" font-size="11" font-weight="600" fill="#364659">Critical Inquiry</text>
+  </g>
+  <g transform="translate(392, 244)">
+    <rect width="152" height="58" rx="12" fill="#FFFFFF" stroke="#408C91" stroke-width="2"/>
+    <circle cx="28" cy="29" r="14" fill="#E8F1F1"/>
+    <circle cx="28" cy="29" r="6" fill="#408C91"/>
+    <text x="50" y="26" font-size="12" font-weight="800" fill="#142D4E">Coaching</text>
+    <text x="50" y="42" font-size="11" font-weight="600" fill="#364659">Individual Care</text>
+  </g>
+  <!-- Center Nurse Leader Portrait -->
+  <g transform="translate(226, 92)">
+    <ellipse cx="64" cy="44" rx="22" ry="25" fill="#E2AD8C"/>
+    <path d="M42 40 C40 16 62 10 80 16 C90 20 90 34 86 42 C78 30 66 28 52 32 Z" fill="#14202E"/>
+    <path d="M18 112 C18 86 38 76 64 76 C90 76 110 86 110 112 L118 190 L10 190 Z" fill="#142D4E"/>
+    <polygon points="50,76 64,122 78,76" fill="#FFFFFF"/>
+    <circle cx="84" cy="104" r="4.5" fill="#C9A34E"/>
+  </g>
+</svg>`;
+
+/* 6. Case Study Art: High-Pressure Shift Handover Dilemma */
+const artCaseDilemma = () => `
+<svg viewBox="0 0 540 320" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Charge nurse listening empathetically to a stressed bedside nurse">
+  <rect width="540" height="320" fill="#F3F7F8"/>
+  <!-- Wall Clock Showing Busy Shift Change (07:00) -->
+  <circle cx="270" cy="64" r="32" fill="#FFFFFF" stroke="#142D4E" stroke-width="3"/>
+  <path d="M270 44 v20 l14 8" fill="none" stroke="#C9A34E" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Duty Roster Board -->
+  <rect x="356" y="34" width="146" height="92" rx="10" fill="#FFFFFF" stroke="#CBD8E1" stroke-width="2"/>
+  <rect x="372" y="50" width="84" height="8" rx="4" fill="#142D4E"/>
+  <rect x="372" y="68" width="112" height="7" rx="3.5" fill="#408C91"/>
+  <rect x="372" y="84" width="96" height="7" rx="3.5" fill="#C9A34E"/>
+  <rect x="372" y="100" width="64" height="7" rx="3.5" fill="#9B2C2C" opacity="0.6"/>
+  <!-- Calm Nurse Manager Listening (Left) -->
+  <g transform="translate(76, 98)">
+    <ellipse cx="64" cy="46" rx="22" ry="25" fill="#E2AD8C"/>
+    <path d="M42 42 C40 18 64 12 82 18 C90 22 90 36 86 42 Z" fill="#14202E"/>
+    <path d="M16 112 C16 86 38 78 64 78 C90 78 112 86 112 112 L120 222 L8 222 Z" fill="#142D4E"/>
+    <polygon points="50,78 64,122 78,78" fill="#FFFFFF"/>
+  </g>
+  <!-- Fatigued Staff Nurse Seeking Support (Right) -->
+  <g transform="translate(288, 108)">
+    <path d="M36 46 C36 16 96 16 96 46 C98 74 90 92 66 96 C42 92 34 74 36 46 Z" fill="#408C91"/>
+    <ellipse cx="66" cy="50" rx="20" ry="22" fill="#E6B493"/>
+    <path d="M58 62 Q66 58 74 62" fill="none" stroke="#8C4E3C" stroke-width="2" stroke-linecap="round"/>
+    <path d="M18 110 C18 86 40 78 66 78 C92 78 114 86 114 110 L122 212 L10 212 Z" fill="#35787C"/>
+  </g>
+</svg>`;
+
+/* 7. Quiz Intro Art: Clinical Assessment Clipboard & Stethoscope */
+const artQuizClipboard = () => `
+<svg viewBox="0 0 640 500" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Clinical knowledge check clipboard and stethoscope">
+  <rect width="640" height="500" fill="#EBF4F4"/>
+  <circle cx="320" cy="250" r="195" fill="#FFFFFF" opacity="0.7"/>
+  <!-- Large Medical Clipboard -->
+  <g transform="translate(175, 52)">
+    <rect x="0" y="24" width="290" height="380" rx="22" fill="#142D4E"/>
+    <rect x="16" y="40" width="258" height="348" rx="14" fill="#FFFFFF"/>
+    <rect x="92" y="6" width="106" height="34" rx="10" fill="#C9A34E"/>
+    <circle cx="145" cy="23" r="6" fill="#FFFFFF"/>
+    <!-- Checklist Rows -->
+    <g transform="translate(40, 82)">
+      <rect width="34" height="34" rx="8" fill="#E8F1F1" stroke="#408C91" stroke-width="2"/>
+      <path d="M9 17 l6 6 l11 -12" fill="none" stroke="#408C91" stroke-width="3" stroke-linecap="round"/>
+      <rect x="50" y="6" width="150" height="9" rx="4.5" fill="#142D4E"/>
+      <rect x="50" y="22" width="105" height="7" rx="3.5" fill="#CBE0E1"/>
+    </g>
+    <g transform="translate(40, 146)">
+      <rect width="34" height="34" rx="8" fill="#E8F1F1" stroke="#408C91" stroke-width="2"/>
+      <path d="M9 17 l6 6 l11 -12" fill="none" stroke="#408C91" stroke-width="3" stroke-linecap="round"/>
+      <rect x="50" y="6" width="162" height="9" rx="4.5" fill="#142D4E"/>
+      <rect x="50" y="22" width="120" height="7" rx="3.5" fill="#CBE0E1"/>
+    </g>
+    <g transform="translate(40, 210)">
+      <rect width="34" height="34" rx="8" fill="#F7F1E1" stroke="#C9A34E" stroke-width="2"/>
+      <circle cx="17" cy="17" r="6" fill="#C9A34E"/>
+      <rect x="50" y="6" width="138" height="9" rx="4.5" fill="#142D4E"/>
+      <rect x="50" y="22" width="94" height="7" rx="3.5" fill="#CBE0E1"/>
+    </g>
+    <!-- 80% Pass Target Badge -->
+    <rect x="40" y="286" width="210" height="62" rx="12" fill="#E8F1F1"/>
+    <text x="145" y="324" text-anchor="middle" font-size="22" font-weight="800" fill="#142D4E">80% Mastery</text>
+  </g>
+  <!-- Stethoscope Draped Around Right Side -->
+  <!-- kept clear of the "80% Mastery" badge (review 4 Dec 2026) -->
+  <path d="M448 160 C540 160 566 300 532 370 C518 398 504 404 504 412" fill="none" stroke="#408C91" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="504" cy="428" r="22" fill="#C9A34E" stroke="#142D4E" stroke-width="4"/>
+  <circle cx="504" cy="428" r="9" fill="#FFFFFF"/>
+</svg>`;
+
+/* 8. Module End Art: Milestone Complete Badge & Uplifted Nursing Team */
+const artModuleComplete = () => `
+<svg viewBox="0 0 640 540" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Module complete achievement shield and smiling nurse leaders">
+  <rect width="640" height="540" fill="#EFF6F6"/>
+  <circle cx="320" cy="185" r="130" fill="#F7F1E1"/>
+  <!-- Achievement Medal / Shield -->
+  <g transform="translate(245, 58)">
+    <path d="M75 0 L146 28 V96 C146 146 114 182 75 202 C36 182 4 146 4 96 V28 Z" fill="#142D4E" stroke="#C9A34E" stroke-width="5"/>
+    <circle cx="75" cy="96" r="42" fill="#408C91"/>
+    <path d="M55 96 l14 14 l28 -28" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Progress Stepping Stones (M1 Done -> M2 Unlocked) -->
+  <g transform="translate(120, 310)">
+    <line x1="50" y1="45" x2="350" y2="45" stroke="#408C91" stroke-width="5"/>
+    <circle cx="65" cy="45" r="36" fill="#408C91"/>
+    <text x="65" y="52" text-anchor="middle" font-size="18" font-weight="800" fill="#FFFFFF">M1 ✔</text>
+
+    <circle cx="200" cy="45" r="40" fill="#FFFFFF" stroke="#C9A34E" stroke-width="5"/>
+    <text x="200" y="52" text-anchor="middle" font-size="18" font-weight="800" fill="#142D4E">M2 →</text>
+
+    <circle cx="335" cy="45" r="34" fill="#FFFFFF" stroke="#CBE0E1" stroke-width="3"/>
+    <text x="335" y="51" text-anchor="middle" font-size="16" font-weight="700" fill="#364659">M3</text>
+  </g>
+  <rect x="148" y="408" width="344" height="62" rx="16" fill="#FFFFFF" stroke="#BDD6D8" stroke-width="2"/>
+  <text x="320" y="446" text-anchor="middle" font-size="18" font-weight="800" fill="#142D4E">Next Stop: Emotional Intelligence</text>
+</svg>`;
+
+/* 9. Final Assessment Intro Art: Executive Clinical Analytics & Mastery Desk */
+const artFinalEval = () => `
+<svg viewBox="0 0 640 520" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Final program evaluation dashboard showing all 7 modules">
+  <rect width="640" height="520" fill="#E9F2F3"/>
+  <!-- Desktop / Tablet Screen Showing 7 Completed Pillars -->
+  <rect x="86" y="74" width="468" height="316" rx="22" fill="#142D4E"/>
+  <rect x="104" y="92" width="432" height="264" rx="12" fill="#FFFFFF"/>
+  <rect x="130" y="116" width="180" height="12" rx="6" fill="#142D4E"/>
+  <rect x="424" y="110" width="84" height="26" rx="13" fill="#F7F1E1" stroke="#C9A34E" stroke-width="1.5"/>
+  <text x="466" y="128" text-anchor="middle" font-size="12" font-weight="800" fill="#142D4E">7 Modules</text>
+  <!-- 7 Rising Mastery Bars -->
+  <g transform="translate(136, 164)">
+    <rect x="0" y="92" width="34" height="72" rx="6" fill="#408C91"/>
+    <rect x="54" y="78" width="34" height="86" rx="6" fill="#408C91"/>
+    <rect x="108" y="64" width="34" height="100" rx="6" fill="#408C91"/>
+    <rect x="162" y="50" width="34" height="114" rx="6" fill="#408C91"/>
+    <rect x="216" y="36" width="34" height="128" rx="6" fill="#408C91"/>
+    <rect x="270" y="22" width="34" height="142" rx="6" fill="#408C91"/>
+    <rect x="324" y="6" width="34" height="158" rx="6" fill="#C9A34E"/>
+  </g>
+  <!-- Gold Graduation / Mastery Star Seal -->
+  <circle cx="514" cy="378" r="54" fill="#C9A34E" stroke="#FFFFFF" stroke-width="6"/>
+  <path d="M514 346 l9 19 l21 3 l-15 15 l4 21 l-19 -10 l-19 10 l4 -21 l-15 -15 l21 -3 z" fill="#142D4E"/>
+</svg>`;
+
+/* 10. Course End Art: Sunlit Thriving Hospital Ward & Horizon */
+const artCourseEnd = () => `
+<svg viewBox="0 0 640 560" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Calm sunlit hospital ward celebrating leadership and wellness">
+  <rect width="640" height="560" fill="#F2F8F8"/>
+  <!--Panoramic Sunlit Window-->
+  <rect x="46" y="52" width="548" height="250" rx="24" fill="#FAF6EB" stroke="#C9A34E" stroke-width="2.5"/>
+  <circle cx="486" cy="138" r="58" fill="#C9A34E" opacity="0.35"/>
+  <path d="M46 246 Q210 184 370 236 T594 218 V302 H46 Z" fill="#DCEBEB"/>
+  <!-- Steady Healthy Heartbeat + Calm Wave -->
+  <path d="M84 176 H210 L226 144 L244 206 L266 112 L288 210 L304 176 H556" fill="none" stroke="#408C91" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Confident Nurse Leader & Thriving Team Silhouette/Portrait -->
+  <g transform="translate(230, 208)">
+    <circle cx="90" cy="24" r="16" fill="#14202E"/>
+    <ellipse cx="90" cy="58" rx="26" ry="30" fill="#E2AD8C"/>
+    <path d="M64 54 C62 26 84 18 106 24 C118 28 118 44 114 54 C106 40 94 36 78 40 Z" fill="#14202E"/>
+    <path d="M82 70 Q90 77 98 70" fill="none" stroke="#9B5642" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M16 144 C16 108 48 98 90 98 C132 98 164 108 164 144 L176 352 L4 352 Z" fill="#142D4E"/>
+    <polygon points="68,98 90,168 112,98" fill="#FFFFFF"/>
+    <circle cx="118" cy="136" r="7" fill="#C9A34E"/>
+  </g>
+  <!-- Floating Completion Pill -->
+  <rect x="160" y="468" width="320" height="50" rx="25" fill="#FFFFFF" stroke="#408C91" stroke-width="2.5"/>
+  <text x="320" y="499" text-anchor="middle" font-size="16" font-weight="800" fill="#142D4E">7 of 7 Modules · Journey Complete</text>
+</svg>`;
+
+/* ============================================================================
+   FRAME HELPERS (Option 6 · Soft Teal Clinical Frame)
+   ============================================================================ */
+const tools = (activeIcon = '') =>
+  `<div style="display:flex;gap:8px">${['doc', 'help', 'home', 'menu'].map(n =>
+    `<span class="ib" style="${activeIcon === n ? 'background:var(--navy);border-color:var(--navy)' : ''}">${ic(n, activeIcon === n ? '#fff' : 'var(--navy)', 20)}</span>`
+  ).join('')}</div>`;
+
+const ecg = (w, h, upto) => {
+  const y = h * 0.58, n = SECS.length, st = w / n;
+  let d = `M0 ${y}`, dd = `M0 ${y}`;
+  for (let i = 0; i < n; i++) {
+    const x = st * (i + 0.5);
+    const g = ` L${x - 11} ${y} L${x - 6} ${y - h * 0.22} L${x - 1} ${y + h * 0.24} L${x + 4} ${y - h * 0.48} L${x + 9} ${y + h * 0.12} L${x + 13} ${y}`;
+    d += g;
+    if (i <= upto) dd += g;
+  }
+  d += ` L${w} ${y}`;
+  const xe = st * (upto + 0.5) + 13;
+  dd += ` L${xe} ${y}`;
+  return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" fill="none" stroke-linejoin="round" stroke-linecap="round" style="display:block;overflow:visible">
+    <path d="${d}" stroke="var(--mist)" stroke-width="2"/>
+    <path d="${dd}" stroke="var(--teal)" stroke-width="3"/>
+    <circle cx="${xe}" cy="${y}" r="6" fill="var(--gold)"/>
+    <circle cx="${xe}" cy="${y}" r="11" fill="none" stroke="var(--gold)" stroke-opacity=".35" stroke-width="4"/>
+  </svg>`;
+};
+
+const head = (full, upto = 3, unit = P.unit, activeTool = '') =>
+  `<div style="position:absolute;top:0;inset-inline:0;height:6px;background:var(--teal)"></div>
+   <div style="position:absolute;top:6px;inset-inline:0;height:76px;background:var(--tint);border-bottom:1px solid var(--tint-mid);display:flex;align-items:center;gap:18px;padding:0 34px;color:var(--navy)">
+     <div style="flex:1">
+       <div class="title">${P.pkg}</div>
+       ${full ? `<div style="font-size:13.5px;font-weight:700;display:flex;align-items:center;gap:8px;margin-top:2px"><span style="width:8px;height:8px;border-radius:50%;background:var(--gold)"></span>${unit}</div>` : ''}
+     </div>
+     ${full ? `<span class="counter">${P.n} of ${P.N}</span>` : ''}
+     ${tools(activeTool)}
+   </div>
+   ${full ? `<div style="position:absolute;top:82px;inset-inline:34px;height:36px;display:flex;align-items:center;gap:14px"><span class="chip g" style="font-size:12px;padding:2px 10px">You are here</span><div style="flex:1">${ecg(1060, 30, upto)}</div></div>` : ''}`;
+
+const player = (o = {}) =>
+  `<div style="position:absolute;bottom:0;inset-inline:0;height:74px;background:var(--tint);border-top:1px solid var(--tint-mid);display:flex;align-items:center;gap:14px;padding:0 34px">
+    <span class="pill outline" ${o.noPrev ? 'style="visibility:hidden"' : ''}>${ic('prev', 'var(--navy)', 19)}Previous</span>
+    ${o.noAudio ? '<span style="flex:1"></span>' : `<span class="ib">${ic('pause', 'var(--navy)', 20)}</span><div class="seek"><i></i><b></b></div><span class="ib">${ic('replay', 'var(--navy)', 20)}</span><span class="ib">${ic('sound', 'var(--navy)', 20)}</span><span class="ib">${ic('cc', 'var(--navy)', 20)}</span>`}
+    <span class="pill navy ${o.open ? '' : 'locked'}">${o.next || 'Next'}${ic('next', '#fff', 19)}</span>
+  </div>`;
+
+const body = (inner, top = 134) =>
+  `<div style="position:absolute;top:${top}px;left:72px;right:72px;bottom:100px;display:flex;flex-direction:column;gap:16px">${inner}</div>`;
+
+const titleBlock = (k, h) =>
+  `<div><div class="k">${k}</div><h2 class="h">${h}</h2></div>`;
+
+const titleScreen = (left, artFn, o = {}) =>
+  `<div class="s">${head(false)}
+    <svg style="position:absolute;right:0;top:82px;height:638px;width:680px" viewBox="0 0 680 638" fill="none"><path d="M140 0 H680 V638 H60 C10 460 50 220 140 0 Z" fill="var(--tint)"/></svg>
+    <div style="position:absolute;top:82px;inset-inline:0;bottom:0;display:grid;grid-template-columns:1fr 1.05fr;align-items:center;padding:0 54px;gap:36px">
+      <div style="display:flex;flex-direction:column;align-items:flex-start">${left}</div>
+      <div style="height:${o.picH || 520}px" class="picframe">${artFn()}</div>
+    </div>
+  </div>`;
+
+/* ============================================================================
+   ALL 25 SHARED SCREENS & GLOBAL LAYERS
+   ============================================================================ */
+const S = [
+  /* ---------- 1. Course Start & Global Overlays ---------- */
+  {
+    id: "SH01",
+    cat: "global",
+    name: "Cover",
+    where: "Course screen 1",
+    voice: "No (G11)",
+    rule: "5b: course name only + dedicated hospital cover illustration",
+    s: () => titleScreen(`
+      <span class="chip g" style="margin-bottom:14px">E-Module Coaching Program</span>
+      <h1 style="font-size:52px;font-weight:800;color:var(--navy);line-height:1.1;margin:0 0 28px">Leadership-Wellness<br>Coaching Program</h1>
+      <span class="pill navy big">Start${ic('next', '#fff', 21)}</span>
+    `, artCover)
+  },
+
+  {
+    id: "SH02",
+    cat: "global",
+    name: "Welcome",
+    where: "Course screen 2",
+    voice: "Yes",
+    rule: "F1 intro with voice (G12); morning huddle vision board illustration",
+    s: () => `<div class="s">${head(true, 0, 'Welcome')}${body(`
+      ${titleBlock('Welcome', 'Welcome to Your Leadership Transformation Journey')}
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:34px;flex:1;align-items:center">
+        <div>
+          <p class="p">Every great transformation begins with one decision — the decision to grow, inspire, and lead with purpose.</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px">
+            ${['Lead with vision.', 'Inspire with empathy.', 'Decide with confidence.', 'Thrive with resilience.'].map((t, i) =>
+              `<div class="box" style="padding:12px 14px;border-top:3px solid ${['var(--teal)', 'var(--gold)', 'var(--navy)', 'var(--teal)'][i]};font-weight:700;color:var(--navy);font-size:16px">${t}</div>`
+            ).join('')}
+          </div>
+        </div>
+        <div style="height:330px;border-radius:20px;overflow:hidden;border:2px solid var(--tint-mid)">${artWelcome()}</div>
+      </div>`)}${player({ noPrev: 1 })}</div>`
+  },
+
+  {
+    id: "SH03",
+    cat: "global",
+    name: "Help layer: how to use the course",
+    where: "Opens from ? on any screen",
+    voice: "No",
+    rule: "5b help is a layer; G8 each bar icon with what it does",
+    s: () => `<div class="s">${head(true, 3, P.unit, 'help')}${body(titleBlock('Module 1 · 1.2 The Four Dimensions', 'The Four Dimensions of Transformational Leadership'))}${player()}
+      <div class="dim"></div>
+      <div style="position:absolute;inset:56px 140px;background:#fff;border-radius:22px;padding:28px 36px;box-shadow:0 20px 50px rgba(11,27,48,.3)">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <b style="font-size:26px;color:var(--navy)">How to use the course</b>
+          <span class="ib">${ic('close', 'var(--navy)', 18)}</span>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px 30px;margin-top:18px">
+          ${[
+            ['prev', 'Previous', 'Go back one screen'],
+            ['next', 'Next', 'Opens after the screen has played once'],
+            ['pause', 'Play / pause', 'Stop or start the narration'],
+            ['replay', 'Replay', 'Play this screen again'],
+            ['sound', 'Sound', 'Mute or unmute audio'],
+            ['cc', 'CC', 'Show or hide narration captions'],
+            ['menu', 'Menu (Left)', 'See sections; ✔ = done, lock = not yet'],
+            ['home', 'Home', 'Return to the 7-module course map'],
+            ['doc', 'Resources', 'Download the module content as PDF'],
+            ['help', 'Help', 'Open this navigation guide anytime']
+          ].map(([n, t, d]) => `<div style="display:flex;gap:12px;align-items:center"><span class="ib" style="background:var(--tint);border-color:var(--tint-mid)">${ic(n, 'var(--navy)', 20)}</span><div><b style="color:var(--navy);font-size:16px">${t}</b><div style="font-size:14px;color:var(--sub)">${d}</div></div></div>`).join('')}
+        </div>
+        <p style="margin-top:16px;font-size:14px;color:var(--sub)">Your progress is saved automatically. You can leave and resume from the same screen.</p>
+      </div>
+    </div>`
+  },
+
+  {
+    id: "SH03B",
+    isNew: true,
+    cat: "global",
+    name: "Menu drawer layer (opens on the left)",
+    where: "Opens from the Menu icon on any screen",
+    voice: "No",
+    rule: "Nadia's rule: Menu always slides out from the left; locked sections marked clearly",
+    s: () => `<div class="s">${head(true, 3, P.unit, 'menu')}${body(titleBlock('Module 1 · 1.2 The Four Dimensions', 'The Four Dimensions of Transformational Leadership'))}${player()}
+      <div class="dim"></div>
+      <div class="drawer-left">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <h4 style="font-size:21px;font-weight:800">Module 1 Menu</h4>
+          <span class="ib" style="width:36px;height:36px;background:#fff">${ic('close', 'var(--navy)', 18)}</span>
+        </div>
+        <div style="font-size:14px;font-weight:700;color:var(--sub)">Your progress in this module: 38%</div>
+        <div class="bar"><i></i></div>
+        <ol>
+          ${SECS.map(([t, s]) => `<li class="${s}">
+            <span class="d"></span>${t}
+            <span style="margin-inline-start:auto;font-size:12.5px;font-weight:700;display:inline-flex;align-items:center;gap:4px">
+              ${s === 'done' ? '✔ Done' : s === 'now' ? 'You are here' : ic('lock', 'var(--navy)', 15)}
+            </span>
+          </li>`).join('')}
+        </ol>
+        <div style="margin-top:auto;padding-top:12px;border-top:1px solid var(--tint-mid);display:flex;justify-content:space-between;align-items:center">
+          <span style="font-size:13px;font-weight:700">Switch module:</span>
+          <span class="pill outline" style="height:36px;padding:0 16px;font-size:13.5px">${ic('home', 'var(--navy)', 16)}Course Map</span>
+        </div>
+      </div>
+    </div>`
+  },
+
+  {
+    id: "SH03C",
+    isNew: true,
+    cat: "global",
+    name: "Resources layer (module PDF)",
+    where: "Opens from the PDF document icon in the top bar",
+    voice: "No",
+    rule: "Agreed resource only: the module content as one PDF (rule 5a)",
+    s: () => `<div class="s">${head(true, 3, P.unit, 'doc')}${body(titleBlock('Module 1 · 1.2 The Four Dimensions', 'The Four Dimensions of Transformational Leadership'))}${player()}
+      <div class="dim"></div>
+      <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:760px;background:#fff;border-radius:22px;padding:30px 36px;box-shadow:0 20px 50px rgba(11,27,48,.3);display:flex;flex-direction:column;gap:16px">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div>
+            <div class="k">Module 1</div>
+            <b style="font-size:25px;color:var(--navy)">Module Resources</b>
+          </div>
+          <span class="ib">${ic('close', 'var(--navy)', 18)}</span>
+        </div>
+        <div style="display:grid;gap:12px;margin-top:4px">
+          ${[
+            ['Module 1 · Transformational Leadership', 'PDF · the full module content to read and print']
+          ].map(([t, sub]) => `<div class="box" style="padding:14px 18px;display:flex;align-items:center;justify-content:space-between;background:var(--paper)">
+            <div style="display:flex;align-items:center;gap:14px">
+              <span style="width:44px;height:44px;border-radius:12px;background:var(--tint);display:grid;place-items:center">${ic('doc', 'var(--teal)', 22)}</span>
+              <div><b style="color:var(--navy);font-size:16.5px">${t}</b><div style="font-size:13.5px;color:var(--sub)">${sub}</div></div>
+            </div>
+            <span class="pill outline" style="height:38px;font-size:14px;padding:0 18px">${ic('download', 'var(--navy)', 17)}Download</span>
+          </div>`).join('')}
+        </div>
+      </div>
+    </div>`
+  },
+
+  {
+    id: "SH03D",
+    isNew: true,
+    cat: "global",
+    name: "Bookmark / resume prompt",
+    where: "Appears automatically when returning to the course",
+    voice: "No",
+    rule: "SCORM bookmarking support for busy nurse managers interrupted on shift",
+    s: () => `<div class="s">${head(false)}
+      <div class="dim"></div>
+      <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:620px;background:#fff;border-radius:22px;padding:34px 38px;border-top:6px solid var(--teal);box-shadow:0 24px 54px rgba(11,27,48,.32);text-align:center">
+        <span style="width:60px;height:60px;border-radius:18px;background:var(--tint);display:inline-grid;place-items:center;margin-bottom:12px">${ic('bookmark', 'var(--teal)', 30)}</span>
+        <h3 style="font-size:28px;font-weight:800;color:var(--navy)">Welcome Back</h3>
+        <p style="font-size:17.5px;color:var(--sub);margin-top:8px">You last left off at <b>Module 1 · 1.2 The Four Dimensions</b> (Screen 7 of 24). Would you like to continue where you stopped?</p>
+        <div style="display:flex;justify-content:center;gap:14px;margin-top:26px">
+          <span class="pill navy big">Resume Where I Left Off${ic('next', '#fff', 20)}</span>
+          <span class="pill outline big">Start Over</span>
+        </div>
+      </div>
+    </div>`
+  },
+
+  {
+    id: "SH04",
+    cat: "global",
+    name: "Pre-training questionnaire (and Post version)",
+    where: "After Welcome (part 2) & Post version before Certificate (part 11)",
+    voice: "Yes (short)",
+    rule: "Google Form in new tab; research code only, zero personal data inside SCORM",
+    s: () => `<div class="s">${head(true, 1, 'Before you start')}${body(`
+      ${titleBlock('Before you start', 'Pre-Training Questionnaire')}
+      <div style="display:grid;grid-template-columns:1.1fr .9fr;gap:34px;flex:1;align-items:center">
+        <div>
+          <p class="p">The questionnaire opens in a new tab. Enter your anonymous research code, submit the form, then return here and select Next.</p>
+          <div class="box" style="display:flex;gap:16px;align-items:center;padding:16px 18px;margin-top:22px;background:var(--gold-soft);border-color:var(--gold-border)">
+            ${ic('key', 'var(--navy)', 30)}
+            <div>
+              <b style="color:var(--navy);font-size:17px">Keep your research code</b>
+              <div style="font-size:15px;color:var(--sub)">Use the exact same code for both pre- and post-training questionnaires.</div>
+            </div>
+          </div>
+          <span class="pill navy big" style="margin-top:24px">Open Questionnaire${ic('ext', '#fff', 20)}</span>
+        </div>
+        <div style="display:grid;gap:12px">
+          ${[['Section A', 'Participant Profile'], ['Section B', 'Transformational Leadership'], ['Section C', 'Leadership & Wellness Practices']].map(([a, b]) =>
+            `<div class="box" style="padding:16px 20px;border-left:5px solid var(--teal);background:#fff"><div style="font-size:12.5px;font-weight:800;color:var(--navy)">${a}</div><div style="font-size:17.5px;font-weight:700;color:var(--navy)">${b}</div></div>`
+          ).join('')}
+        </div>
+      </div>`)}${player()}</div>`
+  },
+
+  {
+    id: "SH05",
+    cat: "global",
+    name: "Course home (7-module journey map)",
+    where: "After Pre-questionnaire; Home icon from any screen",
+    voice: "First visit only",
+    rule: "All 9 stops cleanly aligned inside viewport; locked stops + active module card",
+    s: () => `<div class="s">${head(false, 0, '', 'home')}${body(`
+      <div style="display:flex;justify-content:space-between;align-items:flex-end">
+        ${titleBlock('Your leadership transformation journey', 'Course Map · 7 Modules')}
+        <span class="chip t">Overall Progress: 14%</span>
+      </div>
+      <div style="position:relative;flex:1;margin-top:6px">
+        <svg style="position:absolute;inset:0" width="1136" height="410" viewBox="0 0 1136 410" fill="none">
+          <path d="M55 315 C190 315 190 195 315 195 S460 310 595 290 S740 130 895 130 S985 65 1055 65" stroke="var(--mist)" stroke-width="9" stroke-linecap="round"/>
+          <path d="M55 315 C150 315 175 235 235 205" stroke="var(--teal)" stroke-width="9" stroke-linecap="round"/>
+        </svg>
+        ${[
+          [8, 272, 'Welcome', 'done'],
+          [165, 152, 'Module 1', 'now'],
+          [378, 162, 'Module 2', 'lock'],
+          [498, 256, 'Module 3', 'lock'],
+          [630, 252, 'Module 4', 'lock'],
+          [752, 148, 'Module 5', 'lock'],
+          [872, 96, 'Module 6', 'lock'],
+          [988, 156, 'Module 7', 'lock'],
+          [982, 24, 'Final Eval', 'lock']
+        ].map(([x, y, t, s]) => `<div style="position:absolute;left:${x}px;top:${y}px;width:${s === 'now' ? 196 : 126}px;background:${s === 'now' ? '#fff' : 'var(--paper)'};border:${s === 'now' ? '2.5px solid var(--gold)' : '1px solid var(--mist)'};border-radius:14px;padding:10px 12px;box-shadow:${s === 'now' ? '0 10px 24px rgba(20,45,78,.14)' : 'none'}">
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:800;color:var(--navy)">
+            ${t}${s === 'done' ? ic('check', 'var(--teal)', 16) : s === 'now' ? '<span style="width:9px;height:9px;border-radius:50%;background:var(--gold)"></span>' : ic('lock', 'var(--navy)', 14)}
+          </div>
+          <div style="font-size:12px;font-weight:600;color:var(--sub)">${s === 'done' ? 'Completed' : s === 'now' ? 'In progress · 30%' : 'Locked'}</div>
+          ${s === 'now' ? `<div style="font-size:13.5px;font-weight:800;color:var(--navy);line-height:1.28;margin-top:4px">${MODS[0]}</div><span class="pill navy" style="height:34px;font-size:13.5px;padding:0 16px;margin-top:8px">Continue${ic('next', '#fff', 15)}</span>` : ''}
+        </div>`).join('')}
+      </div>`, 104)}</div>`
+  },
+
+  /* ---------- 2. Per-Module Flow & Interactive Screens ---------- */
+  {
+    id: "SH06",
+    cat: "module",
+    name: "Module opener",
+    where: "Start of each module (×7)",
+    voice: "No (G11)",
+    rule: "Approved Option 6 opener + Nurses’ Station Coaching illustration",
+    s: () => titleScreen(`
+      <div style="display:flex;gap:10px;margin-bottom:14px"><span class="chip t">Module 1 of 7</span><span class="chip g">Leadership + Wellness</span></div>
+      <h1 style="font-size:48px;font-weight:800;color:var(--navy);line-height:1.13">Transformational Leadership</h1>
+      <div style="margin:16px 0 20px">${ecg(260, 28, 0)}</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%">
+        ${[['The Four Dimensions', 'var(--teal)'], ['In Nursing Practice', 'var(--gold)'], ['Case Study', 'var(--navy)']].map(([t, c], i) =>
+          `<div class="box" style="border-top:3px solid ${c};padding:10px 12px"><div style="font-size:11.5px;font-weight:800;color:var(--navy)">PART ${i + 1}</div><div style="font-size:14px;font-weight:700;color:var(--navy)">${t}</div></div>`
+        ).join('')}
+      </div>
+      <span class="pill navy big" style="margin-top:30px">Start Module${ic('next', '#fff', 21)}</span>
+    `, artStationCoaching)
+  },
+
+  {
+    id: "SH07",
+    cat: "module",
+    name: "Module objectives",
+    where: "After each module opener",
+    voice: "Yes",
+    rule: "F2; 3 clean clinical goal cards",
+    s: () => `<div class="s">${head(true, 1)}${body(`
+      ${titleBlock('Module 1 · Objectives', 'What You Will Be Able to Do')}
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;flex:1;align-items:center">
+        ${[1, 2, 3].map(i => `<div class="box" style="padding:22px;height:245px;display:flex;flex-direction:column;gap:12px;background:#fff;border-top:4px solid ${i === 2 ? 'var(--gold)' : 'var(--teal)'};box-shadow:0 6px 18px rgba(20,45,78,.06)">
+          <span style="width:50px;height:50px;border-radius:14px;background:var(--tint);display:grid;place-items:center">${ic('target', 'var(--teal)', 26)}</span>
+          <div style="font-size:13px;font-weight:800;color:var(--navy)">OBJECTIVE ${i}</div>
+          <div class="sme" style="font-size:16.5px">[SME: Module 1 learning objective ${i} text to be confirmed]</div>
+        </div>`).join('')}
+      </div>`)}${player()}</div>`
+  },
+
+  {
+    id: "SH08",
+    cat: "module",
+    name: "Section opener",
+    where: "Start of each section (F3)",
+    voice: "No (G11)",
+    rule: "Title screen with dedicated Corridor Walking Rounds illustration",
+    s: () => titleScreen(`
+      <span class="chip t">Module 1 · Section 2</span>
+      <h1 style="font-size:46px;font-weight:800;color:var(--navy);line-height:1.13;margin:16px 0 18px">The Four Dimensions of Transformational Leadership</h1>
+      <div style="display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;color:var(--navy)">${ic('clock', 'var(--teal)', 18)}About 15 minutes</div>
+      <span class="pill navy big" style="margin-top:30px">Start Section${ic('next', '#fff', 21)}</span>
+    `, artSectionRounds, { picH: 480 })
+  },
+
+  {
+    id: "SH09",
+    cat: "module",
+    name: "Content screen",
+    where: "Standard narrated teaching screens",
+    voice: "Yes, synced with bullets",
+    rule: "One idea per screen + dedicated 4-Dimensions visual diagram",
+    s: () => `<div class="s">${head(true)}${body(`
+      ${titleBlock('Module 1 · 1.2 The Four Dimensions', 'The Four Dimensions of Transformational Leadership')}
+      <div style="display:grid;grid-template-columns:1fr 1.08fr;gap:38px;flex:1;align-items:center">
+        <div style="display:grid;gap:11px">
+          ${['Idealized Influence', 'Inspirational Motivation', 'Intellectual Stimulation', 'Individualized Consideration'].map((t, i) =>
+            `<div class="box" style="padding:13px 16px;display:flex;gap:12px;align-items:center;font-size:18px;font-weight:700;color:var(--navy);background:#fff"><span style="width:32px;height:32px;border-radius:50%;background:var(--tint);border:1px solid var(--tint-mid);display:grid;place-items:center;font-size:14px;font-weight:800">${i + 1}</span>${t}</div>`
+          ).join('')}
+        </div>
+        <div style="height:310px;border-radius:18px;overflow:hidden;border:2px solid var(--tint-mid)">${artFourDimensions()}</div>
+      </div>`)}${player()}</div>`
+  },
+
+  {
+    id: "SH09B",
+    isNew: true,
+    cat: "module",
+    name: "Interactive ward case study (decision scenario)",
+    where: "Section 1.4 & clinical leadership scenarios across modules",
+    voice: "Yes (scenario briefing)",
+    rule: "Realistic hospital dilemma with nursing illustration + 3 leadership decisions",
+    s: () => `<div class="s">${head(true, 5)}${body(`
+      <div style="display:flex;justify-content:space-between;align-items:flex-end">
+        ${titleBlock('Module 1 · 1.4 Clinical Case Study', 'Morning Handover Under Short Staffing')}
+        <span class="chip g">Decision Point</span>
+      </div>
+      <div style="display:grid;grid-template-columns:.92fr 1.08fr;gap:28px;flex:1;align-items:center">
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="height:195px;border-radius:16px;overflow:hidden;border:2px solid var(--tint-mid)">${artCaseDilemma()}</div>
+          <div class="box" style="padding:12px 15px;border-left:4px solid var(--gold);font-size:15px;color:var(--ink)">
+            <b>Ward Situation:</b> Two nurses call in sick before a busy surgical shift. A junior nurse looks overwhelmed during handover. How do you respond first?
+          </div>
+        </div>
+        <div style="display:grid;gap:10px">
+          ${[
+            'Reassign patient loads immediately without discussion so handover finishes on time.',
+            'Acknowledge the pressure, reprioritize non-urgent tasks together, and pair the junior nurse with a buddy.',
+            'Remind the team that hospital policy requires full compliance regardless of staffing.'
+          ].map((opt, i) => `<div style="padding:13px 16px;border-radius:12px;border:${i === 1 ? '2px solid var(--navy)' : '1px solid var(--mist)'};background:${i === 1 ? 'var(--tint)' : '#fff'};display:flex;gap:12px;align-items:center;font-size:15.5px;font-weight:${i === 1 ? '700' : '600'};color:var(--navy)">
+            <span style="width:28px;height:28px;border-radius:50%;background:${i === 1 ? 'var(--navy)' : 'var(--paper)'};color:${i === 1 ? '#fff' : 'var(--navy)'};border:2px solid var(--navy);display:grid;place-items:center;font-size:13px;font-weight:800;flex:none">${'ABC'[i]}</span>
+            <span>${opt}</span>
+          </div>`).join('')}
+        </div>
+      </div>`, 128)}${player({ noAudio: 1, next: 'Confirm Decision', open: 1 })}</div>`
+  },
+
+  {
+    id: "SH09C",
+    isNew: true,
+    cat: "module",
+    name: "Wellness pause: guided breathing break",
+    where: "Modules 3 & 7 wellness activities",
+    voice: "Yes (calm guided audio)",
+    rule: "Supports the Wellness half of the program; the client's timing: breathe in 4 s, exhale 6 s (label_11)",
+    s: () => `<div class="s" style="background:linear-gradient(180deg,#FFFFFF 0%,#EFF7F7 100%)">${head(true, 4, 'Module 3 · Stress Management & Resilience')}${body(`
+      ${titleBlock('Module 3 · Guided Relaxation', 'Mindful Breathing & Relaxation Exercise')}
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:36px;flex:1;align-items:center">
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <p class="p">Take a short wellness break to relax your mind and restore your energy.</p>
+          <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:6px">
+            <div class="box" style="background:#fff;padding:12px;text-align:center;border-top:3px solid var(--teal)"><div style="font-size:22px;font-weight:800;color:var(--navy)">4s</div><div style="font-size:13.5px;font-weight:700;color:var(--sub)">Breathe in slowly</div></div>
+            <div class="box" style="background:#fff;padding:12px;text-align:center;border-top:3px solid var(--navy)"><div style="font-size:22px;font-weight:800;color:var(--navy)">6s</div><div style="font-size:13.5px;font-weight:700;color:var(--sub)">Exhale gently</div></div>
+          </div>
+        </div>
+        <div style="display:grid;place-items:center">
+          <div style="width:270px;height:270px;border-radius:50%;background:rgba(64,140,145,.12);display:grid;place-items:center;border:2px dashed var(--teal)">
+            <div style="width:205px;height:205px;border-radius:50%;background:var(--tint);border:4px solid var(--teal);display:grid;place-items:center;box-shadow:0 12px 30px rgba(64,140,145,.2)">
+              <div style="text-align:center">
+                ${ic('heart', 'var(--teal)', 30)}
+                <div style="font-size:22px;font-weight:800;color:var(--navy);margin-top:4px">Breathe In…</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>`)}${player()}</div>`
+  },
+
+  {
+    id: "SH10",
+    cat: "module",
+    name: "Practice question",
+    where: "Practice in each section (F4) & Quiz questions",
+    voice: "No (G13)",
+    rule: "Q1: single best answer, 4 choices, \"Question n of N\"",
+    s: () => `<div class="s">${head(true, 7)}${body(`
+      <div style="display:flex;justify-content:space-between;align-items:flex-end"><div class="k">Practice</div><span class="chip t">Question 1 of 5</span></div>
+      <h2 class="h" style="font-size:30px">Which statement best describes transformational leadership in nursing management?</h2>
+      <div style="display:grid;gap:10px">
+        ${[
+          'A leadership style that focuses mainly on rules, supervision, and punishment.',
+          'A leadership approach that inspires, motivates, and empowers nursing staff to achieve shared goals.',
+          'A management approach that avoids staff involvement in decision-making.',
+          'A leadership style that delegates all responsibilities without providing guidance.'
+        ].map((t, i) => `<div style="display:flex;gap:14px;align-items:center;padding:12px 16px;border-radius:12px;border:${i === 1 ? '2px solid var(--navy)' : '1px solid var(--mist)'};background:${i === 1 ? 'var(--tint)' : '#fff'};font-size:17px">
+          <span style="width:30px;height:30px;border-radius:50%;border:2px solid var(--navy);display:grid;place-items:center;font-weight:800;color:var(--navy);flex:none;${i === 1 ? 'background:var(--navy);color:#fff' : ''}">${'ABCD'[i]}</span>${t}
+        </div>`).join('')}
+      </div>`, 128)}${player({ noAudio: 1, next: 'Submit', open: 1 })}</div>`
+  },
+
+  {
+    id: "SH11",
+    cat: "module",
+    name: "Feedback layer (correct / not quite)",
+    where: "Over each practice question",
+    voice: "Optional (Q4)",
+    rule: "Q2: explains why right or why wrong",
+    s: () => `<div class="s">${head(true, 7)}${body(`<h2 class="h" style="font-size:30px;margin-top:22px">Which statement best describes transformational leadership in nursing management?</h2>`, 128)}${player({ noAudio: 1, open: 1 })}
+      <div class="dim"></div>
+      <div style="position:absolute;left:90px;top:150px;width:520px;background:#fff;border-radius:20px;padding:24px;border-top:6px solid var(--ok);box-shadow:0 18px 40px rgba(0,0,0,.2)">
+        <div style="display:flex;gap:10px;align-items:center;font-size:24px;font-weight:800;color:var(--ok)">${ic('check', 'var(--ok)', 28)}Correct</div>
+        <p style="font-size:16px;margin-top:10px">Transformational leadership inspires, motivates, and empowers nursing staff to achieve shared goals.</p>
+        <p class="sme" style="font-size:14px;margin-top:8px">[SME: Module 1 questions have no feedback text in the backup]</p>
+        <span class="pill navy" style="margin-top:14px">Continue${ic('next', '#fff', 18)}</span>
+      </div>
+      <div style="position:absolute;right:90px;top:150px;width:520px;background:#fff;border-radius:20px;padding:24px;border-top:6px solid var(--bad);box-shadow:0 18px 40px rgba(0,0,0,.2)">
+        <div style="display:flex;gap:10px;align-items:center;font-size:24px;font-weight:800;color:var(--bad)">${ic('x', 'var(--bad)', 28)}Not quite</div>
+        <p style="font-size:16px;margin-top:10px">Review how transformational leaders engage staff, then try once more.</p>
+        <p class="sme" style="font-size:14px;margin-top:8px">[SME: rationale for incorrect distractors]</p>
+        <span class="pill outline" style="margin-top:14px">${ic('retry', 'var(--navy)', 18)}Try again</span>
+      </div>
+    </div>`
+  },
+
+  {
+    id: "SH12",
+    cat: "module",
+    name: "Reflection",
+    where: "Reflection activities in the modules",
+    voice: "Yes (prompt only)",
+    rule: "Short answer; SCORM 1.2 keeps up to 255 characters",
+    s: () => `<div class="s">${head(true, 4)}${body(`
+      ${titleBlock('Module 1 · Practical Reflection', 'Pause and Reflect')}
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px;flex:1">
+        <div class="box" style="padding:20px;border-left:4px solid var(--gold)">
+          <div style="font-size:13px;font-weight:800;color:var(--navy)">THE SITUATION</div>
+          <p style="font-size:18px;margin-top:6px">A nurse manager notices that staff morale is declining because of increased workloads and frequent staffing shortages.</p>
+          <div style="font-size:13px;font-weight:800;color:var(--navy);margin-top:14px">YOUR QUESTION</div>
+          <p style="font-size:18px;font-weight:700;color:var(--navy)">How can Inspirational Motivation improve team morale?</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="flex:1;border:2px solid var(--navy);border-radius:14px;padding:16px;font-size:16px;color:var(--sub);background:#fff">Write your thoughts here…</div>
+          <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--sub)">
+            <span>${ic('edit', 'var(--teal)', 16)} Not graded · saved to your reflection notes</span><span>0 / 255</span>
+          </div>
+        </div>
+      </div>`)}${player({ next: 'Save and continue' })}</div>`
+  },
+
+  {
+    id: "SH13",
+    cat: "module",
+    name: "Module summary",
+    where: "End of each module (F5)",
+    voice: "Yes",
+    rule: "One visual summary per module; 4 pillars side by side",
+    s: () => `<div class="s">${head(true, 6)}${body(`
+      ${titleBlock('Module 1 · Summary', 'Key Learning Points')}
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;flex:1;align-items:center">
+        ${[
+          ['Idealized Influence', 'Ethical behavior, professionalism, accountability and integrity'],
+          ['Inspirational Motivation', 'A shared vision, motivated teams, recognized achievements'],
+          ['Intellectual Stimulation', 'Critical thinking, innovative problem-solving, quality improvement'],
+          ['Individualized Consideration', 'Coaching, mentorship and development for each staff member']
+        ].map(([t, d], i) => `<div class="box" style="padding:18px;height:250px;background:#fff;border-top:5px solid ${['var(--teal)', 'var(--gold)', 'var(--navy)', 'var(--teal)'][i]}">
+          <div style="font-size:30px;font-weight:800;color:var(--navy)">${i + 1}</div>
+          <div style="font-size:18px;font-weight:800;color:var(--navy);line-height:1.3;margin:4px 0 8px">${t}</div>
+          <div style="font-size:15px;color:var(--sub)">${d}</div>
+        </div>`).join('')}
+      </div>`)}${player()}</div>`
+  },
+
+  /* ---------- 3. Quizzes, Final Evaluation & Course End ---------- */
+  {
+    id: "SH14",
+    cat: "eval",
+    name: "Knowledge check intro",
+    where: "Before each module quiz",
+    voice: "No",
+    rule: "Dedicated Clinical Clipboard & Stethoscope illustration; 80%, 2 attempts",
+    s: () => titleScreen(`
+      <span class="chip t">Module 1 · Knowledge Check</span>
+      <h1 style="font-size:46px;font-weight:800;color:var(--navy);line-height:1.13;margin:16px 0 20px">Check Your Knowledge</h1>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;width:100%">
+        ${[['5', 'questions'], ['10', 'minutes'], ['80%', 'to pass'], ['2', 'attempts']].map(([a, b]) =>
+          `<div class="box" style="padding:12px 16px"><span style="font-size:26px;font-weight:800;color:var(--navy)">${a}</span> <span style="font-size:15px;font-weight:700;color:var(--sub)">${b}</span></div>`
+        ).join('')}
+      </div>
+      <span class="pill navy big" style="margin-top:28px">Start the Check${ic('next', '#fff', 21)}</span>
+    `, artQuizClipboard, { picH: 470 })
+  },
+
+  {
+    id: "SH15",
+    cat: "eval",
+    name: "Result: passed",
+    where: "After each module quiz & final assessment",
+    voice: "Optional",
+    rule: "Q3 pass feedback + review answers option",
+    s: () => `<div class="s">${head(true, 7)}${body(`
+      <div style="flex:1;display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center">
+        <div style="width:290px;height:290px;border-radius:50%;background:conic-gradient(var(--teal) 0 80%,var(--mist) 80% 100%);display:grid;place-items:center;justify-self:center">
+          <div style="width:232px;height:232px;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center">
+            <div><div style="font-size:58px;font-weight:800;color:var(--navy)">80%</div><div style="font-size:16px;font-weight:700;color:var(--sub)">4 of 5 correct</div></div>
+          </div>
+        </div>
+        <div>
+          <span class="chip" style="background:var(--ok-soft);color:var(--ok)">${ic('check', 'var(--ok)', 18)}Passed</span>
+          <h2 class="h" style="margin:12px 0 10px">Well Done</h2>
+          <p class="p">You passed the Module 1 knowledge check. Module 2 is now unlocked on your course map.</p>
+          <div style="display:flex;gap:12px;margin-top:24px"><span class="pill navy big">Continue${ic('next', '#fff', 21)}</span><span class="pill outline big">Review Answers</span></div>
+        </div>
+      </div>`, 110)}</div>`
+  },
+
+  {
+    id: "SH16",
+    cat: "eval",
+    name: "Result: not passed",
+    where: "After each module quiz & final assessment",
+    voice: "Optional",
+    rule: "Q3 retry path; remaining attempts shown clearly",
+    s: () => `<div class="s">${head(true, 7)}${body(`
+      <div style="flex:1;display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center">
+        <div style="width:290px;height:290px;border-radius:50%;background:conic-gradient(var(--gold) 0 60%,var(--mist) 60% 100%);display:grid;place-items:center;justify-self:center">
+          <div style="width:232px;height:232px;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center">
+            <div><div style="font-size:58px;font-weight:800;color:var(--navy)">60%</div><div style="font-size:16px;font-weight:700;color:var(--sub)">3 of 5 correct</div></div>
+          </div>
+        </div>
+        <div>
+          <span class="chip" style="background:var(--bad-soft);color:var(--bad)">${ic('flag', 'var(--bad)', 18)}Not passed yet</span>
+          <h2 class="h" style="margin:12px 0 10px">Let's Try Again</h2>
+          <p class="p">You need 80% to pass. Review the module key points, then try once more. You have 1 attempt left.</p>
+          <div style="display:flex;gap:12px;margin-top:24px"><span class="pill navy big">${ic('retry', '#fff', 20)}Review Module</span><span class="pill outline big">Retry Check</span></div>
+        </div>
+      </div>`, 110)}</div>`
+  },
+
+  {
+    id: "SH17",
+    cat: "eval",
+    name: "Module end",
+    where: "End of each module (F6)",
+    voice: "Yes (short)",
+    rule: "Dedicated Milestone Shield & Stepping-Stone illustration",
+    s: () => titleScreen(`
+      <span class="chip g">${ic('check', 'var(--navy)', 16)}Module 1 Complete</span>
+      <h1 style="font-size:44px;font-weight:800;color:var(--navy);line-height:1.13;margin:16px 0 14px">You Finished Transformational Leadership</h1>
+      <p style="font-size:18.5px;color:var(--ink)">Up next: <b>Module 2 · Emotional Intelligence</b></p>
+      <div style="display:flex;gap:12px;margin-top:28px"><span class="pill navy big">Go to Module 2${ic('next', '#fff', 21)}</span><span class="pill outline big">Course Map</span></div>
+    `, artModuleComplete, { picH: 490 })
+  },
+
+  {
+    id: "SH18",
+    cat: "eval",
+    name: "Final assessment intro",
+    where: "After Module 7 (client part 10)",
+    voice: "No",
+    rule: "Dedicated 7-Module Mastery Analytics illustration; settings from quiz 25",
+    s: () => titleScreen(`
+      <span class="chip t">Final Evaluation</span>
+      <h1 style="font-size:44px;font-weight:800;color:var(--navy);line-height:1.13;margin:16px 0 20px">Post-Training Knowledge Assessment</h1>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;width:100%">
+        ${[['<span class="sme" style="font-size:18px">[SME: 6?]</span>', 'questions'], ['20', 'minutes'], ['80%', 'to pass'], ['2', 'attempts']].map(([a, b]) =>
+          `<div class="box" style="padding:12px 16px"><span style="font-size:26px;font-weight:800;color:var(--navy)">${a}</span> <span style="font-size:15px;font-weight:700;color:var(--sub)">${b}</span></div>`
+        ).join('')}
+      </div>
+      <p style="font-size:15px;color:var(--sub);margin-top:14px">Answers are shown at the end, not after each question.</p>
+      <span class="pill navy big" style="margin-top:20px">Start Assessment${ic('next', '#fff', 21)}</span>
+    `, artFinalEval, { picH: 480 })
+  },
+
+  {
+    id: "SH19",
+    cat: "eval",
+    name: "Certificate",
+    where: "After Post-training questionnaire (client part 12)",
+    voice: "No",
+    rule: "Personalized & downloadable PDF; unlocks after all modules + final assessment",
+    s: () => `<div class="s" style="background:var(--tint)">${head(false)}
+      <div style="position:absolute;top:106px;left:50%;transform:translateX(-50%);width:820px;height:476px;background:#fff;border-radius:12px;box-shadow:0 18px 40px rgba(20,45,78,.12);padding:16px">
+        <div style="height:100%;border:2px solid var(--gold);border-radius:8px;padding:34px 50px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;position:relative">
+          <div style="position:absolute;top:0;inset-inline:0;height:6px;background:var(--teal)"></div>
+          ${ic('award', 'var(--gold)', 46)}
+          <div style="font-size:14px;font-weight:800;letter-spacing:2px;color:var(--navy)">CERTIFICATE OF COMPLETION</div>
+          <div style="font-size:15px;color:var(--sub);margin-top:6px">This certifies that</div>
+          <div style="font-size:36px;font-weight:800;color:var(--navy);border-bottom:2px solid var(--mist);padding:0 40px 6px">[Participant Name]</div>
+          <div style="font-size:15px;color:var(--sub);margin-top:6px">has successfully completed the</div>
+          <div style="font-size:24px;font-weight:800;color:var(--navy)">${P.pkg}</div>
+          <div style="font-size:14px;color:var(--sub)">7 Modules · 8 Contact Hours · Final Knowledge Assessment Passed</div>
+          <div style="display:flex;justify-content:space-between;width:100%;margin-top:auto;font-size:13px;color:var(--navy)">
+            <span>Date: [Completion Date]</span>
+            <span class="sme">[SME: Authorized Signature / Institution]</span>
+          </div>
+        </div>
+      </div>
+      <div style="position:absolute;bottom:24px;left:50%;transform:translateX(-50%);display:flex;gap:12px">
+        <span class="pill navy big">${ic('download', '#fff', 20)}Download Certificate (PDF)</span>
+        <span class="pill outline big">Continue</span>
+      </div>
+    </div>`
+  },
+
+  {
+    id: "SH20",
+    cat: "eval",
+    name: "Course end",
+    where: "Final screen of the program",
+    voice: "Yes (short)",
+    rule: "Dedicated Sunlit Thriving Ward & Horizon illustration; 4 mission lines",
+    s: () => titleScreen(`
+      <span class="chip g">Program Complete</span>
+      <h1 style="font-size:45px;font-weight:800;color:var(--navy);line-height:1.13;margin:16px 0 14px">Your Leadership Journey Continues</h1>
+      <div style="display:grid;gap:7px;font-size:18px;font-weight:700;color:var(--navy)">
+        ${['Lead with vision.', 'Inspire with empathy.', 'Decide with confidence.', 'Thrive with resilience.'].map(t =>
+          `<div style="display:flex;gap:10px;align-items:center"><span style="width:8px;height:8px;border-radius:50%;background:var(--gold)"></span>${t}</div>`
+        ).join('')}
+      </div>
+      <div style="display:flex;gap:12px;margin-top:28px"><span class="pill navy big">Exit Course</span><span class="pill outline big">Course Map</span></div>
+    `, artCourseEnd)
+  }
+];
+
+/* ============================================================================
+   RENDER GRID, FILTERING & FULLSCREEN LIGHTBOX
+   ============================================================================ */
+const gridEl = document.getElementById('grid');
+let visibleScreens = [...S];
+let currentLbIndex = 0;
+
+const fitAll = () => {
+  document.querySelectorAll('.vp').forEach(v => {
+    const st = v.firstElementChild;
+    if (st && v.clientWidth > 0) {
+      st.style.transform = `scale(${v.clientWidth / 1280})`;
+    }
+  });
+  const lbVp = document.getElementById('lbVp');
+  const lbStage = document.getElementById('lbStage');
+  if (lbVp && lbStage && lbVp.clientWidth > 0) {
+    lbStage.style.transform = `scale(${lbVp.clientWidth / 1280})`;
+  }
+};
+
+const renderGrid = (cat = 'all') => {
+  visibleScreens = cat === 'all' ? [...S] : S.filter(item => item.cat === cat);
+  gridEl.innerHTML = visibleScreens.map((x, idx) => `
+    <section class="card" id="${x.id}" data-idx="${idx}">
+      <div class="card-top">
+        <h2>
+          <span class="id">${x.id}</span>
+          ${x.name}
+          ${x.isNew ? '<span class="new-tag">NEW</span>' : ''}
+        </h2>
+        <button type="button" class="zoom-btn" data-idx="${idx}">Enlarge ↗</button>
+      </div>
+      <div class="meta"><b>Where:</b> ${x.where} · <b>Voice:</b> ${x.voice} · <b>Rule:</b> ${x.rule}</div>
+      <div class="vp" data-idx="${idx}">
+        <div class="stage">${x.s()}</div>
+      </div>
+    </section>
+  `).join('');
+  requestAnimationFrame(fitAll);
+};
+
+/* Lightbox Controls */
+const lb = document.getElementById('lightbox');
+const lbTitle = document.getElementById('lbTitle');
+const lbStage = document.getElementById('lbStage');
+
+const openLightbox = (idx) => {
+  currentLbIndex = idx;
+  const item = visibleScreens[currentLbIndex];
+  if (!item) return;
+  lbTitle.textContent = `${item.id} · ${item.name} (${item.where})`;
+  lbStage.innerHTML = item.s();
+  lb.classList.add('open');
+  requestAnimationFrame(fitAll);
+};
+
+const closeLightbox = () => lb.classList.remove('open');
+
+gridEl.addEventListener('click', (e) => {
+  const trigger = e.target.closest('[data-idx]');
+  if (trigger) {
+    openLightbox(Number(trigger.dataset.idx));
+  }
+});
+
+document.getElementById('lbClose').addEventListener('click', closeLightbox);
+document.getElementById('lbPrev').addEventListener('click', () => {
+  openLightbox((currentLbIndex - 1 + visibleScreens.length) % visibleScreens.length);
+});
+document.getElementById('lbNext').addEventListener('click', () => {
+  openLightbox((currentLbIndex + 1) % visibleScreens.length);
+});
+lb.addEventListener('click', (e) => {
+  if (e.target === lb) closeLightbox();
+});
+window.addEventListener('keydown', (e) => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') openLightbox((currentLbIndex - 1 + visibleScreens.length) % visibleScreens.length);
+  if (e.key === 'ArrowRight') openLightbox((currentLbIndex + 1) % visibleScreens.length);
+});
+
+/* Filter Buttons */
+document.querySelectorAll('.f-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderGrid(btn.dataset.cat);
+  });
+});
+
+window.addEventListener('load', () => {
+  renderGrid('all');
+  fitAll();
+});
+window.addEventListener('resize', fitAll);
+if (document.fonts && document.fonts.ready) {
+  document.fonts.ready.then(fitAll);
+}
+</script>
+</body>
+</html>
